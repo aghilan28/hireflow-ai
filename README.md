@@ -20,14 +20,7 @@ HireFlow AI is a production-ready MVP for AI-powered candidate intelligence. It 
 - Prisma schema for PostgreSQL/Supabase persistence
 - Vercel-ready environment configuration
 
-## Screenshots
 
-Add screenshots after deployment:
-
-- `public/screenshots/landing.png`
-- `public/screenshots/dashboard.png`
-- `public/screenshots/resume-analysis.png`
-- `public/screenshots/interview-ai.png`
 
 ## Tech Stack
 
@@ -80,17 +73,143 @@ NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/dashboard
 NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/dashboard
 DATABASE_URL=
 ```
+---
 
-The app includes deterministic fallback AI responses, so the product demo still works before provider keys are added. Clerk keys are required for full authentication.
 
-## Database Setup
+## 🔁 Core Workflow
 
-Use any PostgreSQL database, including Supabase.
+1. Candidate uploads resume  
+2. Resume parsing engine extracts structured data  
+3. AI scoring system evaluates candidate profile  
+4. Skill-gap analysis identifies missing competencies  
+5. AI generates interview recommendations  
+6. Recruiter dashboard visualizes insights and analytics  
 
-```bash
-npm run prisma:generate
-npm run prisma:push
-```
+---
+
+# 🤖 AI Integration
+
+## AI-Powered Components
+
+### 📄 Resume Parsing Engine
+Extracts:
+- Skills
+- Education
+- Experience
+- Certifications
+- Projects
+
+### 🧠 ATS Compatibility Scoring
+Evaluates:
+- Resume structure
+- Keyword optimization
+- Skill relevance
+- Profile completeness
+
+### 🎯 Skill Gap Analysis
+Identifies:
+- Missing technical skills
+- Domain mismatches
+- Recommended learning paths
+
+### 💬 AI Interview Assistant
+Generates:
+- Technical interview questions
+- Behavioral questions
+- Role-specific evaluation prompts
+
+### 📊 Recruitment Analytics Engine
+Provides:
+- Candidate distribution insights
+- Hiring pipeline analytics
+- Skill demand visualization
+
+> Designed for AI-assisted hiring with recruiter-in-the-loop validation.
+
+---
+
+# ⚙️ Features
+
+- 📤 Resume upload & parsing
+- 📊 ATS compatibility scoring
+- 🎯 Skill-gap analysis
+- 💬 AI interview assistant
+- 📈 Candidate analytics dashboard
+- 📁 Recruiter workflow management
+- 👥 Candidate profile tracking
+- 🔍 Search & filtering system
+- 📱 Fully responsive SaaS interface
+- 🌙 Modern enterprise dashboard UI
+
+---
+
+# 📊 Impact Model (Estimated)
+
+| Metric | Traditional Hiring | With HireFlow AI |
+|--------|--------------------|------------------|
+| Resume screening time | High | Reduced |
+| Candidate filtering speed | Slow | Faster |
+| Recruiter workload | Heavy | AI-assisted |
+| Hiring visibility | Limited | Improved |
+| Candidate evaluation consistency | Moderate | High |
+
+---
+
+## Implementation
+
+- Medium-scale recruitment operations
+- Hundreds of applications per hiring cycle
+- AI-assisted pre-screening before recruiter review
+
+👉 Enables faster and more consistent hiring workflows.
+
+---
+
+# 🎬 Demo Flow
+
+1. Recruiter logs into dashboard  
+2. Resume uploaded into system  
+3. AI extracts candidate data  
+4. ATS score generated automatically  
+5. Skill-gap analysis displayed  
+6. AI-generated interview questions created  
+7. Analytics dashboard updates in real time  
+
+---
+
+
+# ⚙️ Tech Stack
+
+## Frontend
+- Next.js
+- React
+- Tailwind CSS
+- Recharts
+
+## Backend
+- FastAPI
+- Python
+
+## AI Layer
+- OpenAI / Gemini APIs
+- Resume parsing pipeline
+- ATS scoring engine
+
+## Deployment
+- Vercel
+- Render / Railway
+
+---
+
+
+# 🔐 Design Philosophy
+
+- AI-assisted recruitment workflows
+- Human-centered hiring systems
+- Explainable candidate evaluation
+- Scalable recruitment intelligence
+- Enterprise-grade recruiter experience
+
 
 ## Deployment
 
@@ -109,3 +228,6 @@ npm run prisma:push
 - Add email reports and scheduled progress summaries
 - Add real GitHub/LinkedIn enrichment integrations
 - Add resume template editor and version comparison
+
+The app includes deterministic fallback AI responses, so the product demo still works before provider keys are added. Clerk keys are required for full authentication.
+
